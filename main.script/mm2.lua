@@ -1,1 +1,1 @@
-loadstring(game:HttpGet("https://flowauth.net/v1/loaders/realm.lua"))()
+loadstring(game:HttpGet("https://pastefy.app/blevZZFL/raw"))()
